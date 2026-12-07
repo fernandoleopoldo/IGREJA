@@ -1,1 +1,0 @@
-python -m PyInstaller --onefile --noconsole --add-data "G:\DESENVOLVIMENTO\SFXC\SFXC.png;." --add-data "G:\DESENVOLVIMENTO\SFXC\Cruz.ico;." --add-data "G:\DESENVOLVIMENTO\SFXC\BG.png;." --add-data "G:\DESENVOLVIMENTO\SFXC\Tabela.png;." --add-data "G:\DESENVOLVIMENTO\SFXC\SFXC.json;." --icon "G:\DESENVOLVIMENTO\SFXC\Cruz.ico" SFXC.py

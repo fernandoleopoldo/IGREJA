@@ -1,6 +1,6 @@
 # ⛪ Sistema de Gerenciamento Paroquial
 
-Aplicação desktop desenvolvida em **Python e PyQt5** para centralizar e facilitar o gerenciamento da **Paróquia Nossa Senhora de Fátima**.
+Aplicação desktop desenvolvida em **Python e PySide6** para centralizar e facilitar o gerenciamento da **Paróquia Nossa Senhora de Fátima**.
 
 O sistema funciona com uma interface principal (Launcher), reunindo diferentes módulos paroquiais em uma única aplicação, permitindo abrir cada funcionalidade de maneira independente, sem precisar executar os arquivos Python manualmente.
 
@@ -12,7 +12,7 @@ O sistema funciona com uma interface principal (Launcher), reunindo diferentes m
 - **Carregamento dinâmico:** os módulos Python são importados em tempo de execução, sem necessidade de gerar executáveis individuais.
 - **Gerenciamento de janelas:** evita a abertura de múltiplas instâncias do mesmo módulo.
 - **Data e hora em tempo real:** exibição automática da data, horário e saudação conforme o período do dia.
-- **Interface gráfica:** desenvolvida com PyQt5.
+- **Interface gráfica:** desenvolvida com PySide6.
 - **Recursos visuais:** utilização de imagens de fundo, identificação da paróquia e ícone personalizado.
 - **Tratamento de erros:** mensagens informativas para arquivos ausentes ou falhas durante o carregamento dos módulos.
 
@@ -78,15 +78,15 @@ PROJETO_IGREJA/
 ## ⚙️ Requisitos
 
 - Python 3.x
-- PyQt5
+- PySide6
 - Sistema operacional Windows ou Linux.
 
 ### Dependências
 
-Instale o PyQt5 utilizando o pip:
+Instale o PySide6 utilizando o pip:
 
 ```bash
-pip install PyQt5
+pip install PySide6
 ```
 
 Os demais módulos poderão possuir dependências próprias, que deverão ser instaladas conforme suas necessidades.
@@ -108,7 +108,7 @@ cd PROJETO_IGREJA
 **3. Instale as dependências:**
 
 ```bash
-pip install PyQt5
+pip install PySide6
 ```
 
 **4. Execute a aplicação:**
@@ -183,7 +183,7 @@ Depois de incluído na configuração e na interface, o novo módulo poderá ser
 | Tecnologia | Aplicação |
 |---|---|
 | Python | Linguagem de programação. |
-| PyQt5 | Desenvolvimento da interface gráfica. |
+| PySide6 | Desenvolvimento da interface gráfica. |
 | importlib | Importação dinâmica dos módulos. |
 | datetime | Controle de data e horário. |
 | locale | Formatação da data conforme o idioma. |
